@@ -1,0 +1,165 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #222;
+}
+
+/* Navbar */
+header {
+  background: #fff;
+  padding: 15px 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #0077b6;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #fff;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+.hero-content h3 {
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0077b6;
+}
+
+.hero-buttons .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 25px;
+  text-decoration: none;
+  background: #444;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.hero-buttons .btn:hover {
+  opacity: 0.9;
+}
+
+.btn.accent {
+  background: #0077b6;
+}
+
+/* Sections */
+section {
+  padding: 60px 10%;
+}
+
+section h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  border-left: 5px solid #0077b6;
+  padding-left: 10px;
+}
+
+.about ul {
+  list-style: square;
+  margin-left: 20px;
+}
+
+/* Skills */
+.skills-list {
+  margin-bottom: 20px;
+}
+
+.skill {
+  margin: 10px 0;
+}
+
+.bar {
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.level {
+  background: #0077b6;
+  height: 100%;
+}
+
+/* Contact */
+.contact-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.contact-form button {
+  align-self: flex-start;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: #fff;
+  font-size: 0.9rem;
+}
